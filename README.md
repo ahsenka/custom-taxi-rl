@@ -1,6 +1,6 @@
 #  6x6 Custom Taxi Environment ve Q-Learning Uygulaması
 
-Bu proje, Gymnasium kütüphanesindeki klasik **Taxi-v3** ortamının genişletilerek yeniden tasarlanmasını ve bu ortam üzerinde **Q-learning algoritması** ile ajan eğitilmesini içermektedir.
+Bu proje, Gymnasium kütüphanesindeki klasik **Taxi-vx** ortamının genişletilerek yeniden tasarlanmasını ve bu ortam üzerinde **Q-learning algoritması** ile ajan eğitilmesini içermektedir.
 
 ---
 
@@ -17,9 +17,9 @@ Bu çalışmanın amacı:
 
 ##  Yapılan Geliştirmeler
 
-Orijinal Taxi-v3 ortamı aşağıdaki şekilde genişletilmiştir:
+Orijinal Taxi-vx ortamı aşağıdaki şekilde genişletilmiştir:
 
-| Özellik              | Orijinal Taxi-v3 | Bu Proje |
+| Özellik              | Orijinal Taxi-vx | Bu Proje |
 |---------------------|------------------|----------|
 | Grid Boyutu         | 5x5              | **6x6**  |
 | Lokasyon Sayısı     | 4                | **5**    |
