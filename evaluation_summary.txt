@@ -1,0 +1,6 @@
+=== Evaluation Results ===
+Test episodes   : 200
+Success count   : 199
+Success rate    : 99.50%
+Average reward  : 7.50
+Average steps   : 13.39
