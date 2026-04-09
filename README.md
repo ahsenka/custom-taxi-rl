@@ -146,7 +146,75 @@ Eğitilmiş ajan bir bölümde:
 - En kısa yoldan hedefe gider
 - Dropoff işlemini yapar
 
-Demo çıktısı: demo_output.txt dosyasına bakınız
+Demo çıktısı: 
+
+=== DEMO START ===
+========================================
+Taxi position    : (2, 4)
+Passenger state  : 4
+Destination      : 2 (Y)
+========================================
+     R      .      .      .      .      G
+     .      .      .      .      .      .
+     .      .   P(W)      .      T      .
+     .      .      .      .      .      .
+     .      .      .      .      .      .
+  D(Y)      .      .      .      .      B
+========================================
+
+STEP 1
+Action : 3 (west)
+Reward : -1
+========================================
+Taxi position    : (2, 3)
+Passenger state  : 4
+Destination      : 2 (Y)
+========================================
+     R      .      .      .      .      G
+     .      .      .      .      .      .
+     .      .   P(W)      T      .      .
+     .      .      .      .      .      .
+     .      .      .      .      .      .
+  D(Y)      .      .      .      .      B
+========================================
+
+STEP 2
+Action : 3 (west)
+Reward : -1
+========================================
+Taxi position    : (2, 2)
+Passenger state  : 4
+Destination      : 2 (Y)
+========================================
+     R      .      .      .      .      G
+     .      .      .      .      .      .
+     .      .      T      .      .      .
+     .      .      .      .      .      .
+     .      .      .      .      .      .
+  D(Y)      .      .      .      .      B
+========================================
+
+---Adımların tamamını görüntülemek için demo_utput.txt dosyasına bakabilirsiniz.---
+
+STEP 9
+Action : 5 (dropoff)
+Reward : 20
+========================================
+Taxi position    : (5, 0)
+Passenger state  : 2
+Destination      : 2 (Y)
+========================================
+     R      .      .      .      .      G
+     .      .      .      .      .      .
+     .      .      W      .      .      .
+     .      .      .      .      .      .
+     .      .      .      .      .      .
+     T      .      .      .      .      B
+========================================
+
+=== DEMO FINISHED ===
+Terminated: True
+Truncated : False
 
 ##  Proje Yapısı
 
