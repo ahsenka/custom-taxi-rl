@@ -146,8 +146,11 @@ Eğitilmiş ajan bir bölümde:
 - En kısa yoldan hedefe gider
 - Dropoff işlemini yapar
 
-Demo çıktısı: 
+## Demo Çıktısı (Örnek Episode)
 
+Aşağıda eğitilmiş ajanın bir bölümde sergilediği davranışın örnek bir kesiti verilmiştir:
+
+```text
 === DEMO START ===
 ========================================
 Taxi position    : (2, 4)
@@ -194,7 +197,7 @@ Destination      : 2 (Y)
   D(Y)      .      .      .      .      B
 ========================================
 
----Adımların tamamını görüntülemek için demo_utput.txt dosyasına bakabilirsiniz.---
+... (Devamı için demo_output.txt dosyasına bakınız) ...
 
 STEP 9
 Action : 5 (dropoff)
@@ -215,7 +218,6 @@ Destination      : 2 (Y)
 === DEMO FINISHED ===
 Terminated: True
 Truncated : False
-
 ##  Proje Yapısı
 
 taxi-homework/
